@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Join the waitlist | Plinth</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/plinth/signup.html">
+<meta name="description" content="Join the Plinth demo waitlist in three steps: shop type, monthly volume and email. Nothing is sent or stored.">
+<meta name="theme-color" content="#EDF1F1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Plinth"><meta property="og:title" content="Join the waitlist | Plinth"><meta property="og:description" content="Join the Plinth demo waitlist in three steps: shop type, monthly volume and email. Nothing is sent or stored."><meta property="og:image" content="https://plinth.example/assets/og.jpg"><meta property="og:url" content="https://souwerop-lab.github.io/plinth/signup.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="assets/site.css?v=mxm6uxff">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr"><div class="wrap hdr__in">
+  <a class="logo" href="index.html" aria-label="Plinth, home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10.5" r="6.5" fill="currentColor" opacity=".6"/><rect x="3.5" y="19" width="25" height="9.5" rx="4" fill="currentColor"/></svg><span>Plinth</span></a>
+  <nav class="nav" aria-label="Main"><a href="try.html">Try it</a><a href="use-cases.html">Use cases</a><a href="gallery.html">Gallery</a><a href="pricing.html">Pricing</a><a href="api.html">API</a><a href="about.html">About</a></nav>
+  <div class="hdr__r"><a class="btn btn--sm" href="signup.html">Join the waitlist<span class="btn__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a><button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet" data-menu><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</div></header>
+<main id="main">
+<section class="ph"><div class="wrap ph--img"><div><span class="eyebrow">Waitlist · demo</span><h1>Get on the list.</h1><p class="lede">Three short steps. This is a demo form: it checks your answers and shows a confirmation, but sends and stores nothing.</p></div><div class="ph__img"><img src="assets/img/uc-jewel-s.webp" alt="A silver ring and chain on a stone slab" width="900" height="506"></div></div></section>
+<section class="sec--tight" style="padding-bottom:96px"><div class="wrap two">
+<form class="form" data-wiz novalidate aria-label="Waitlist form">
+  <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+  <p class="note" data-stepl aria-live="polite">Step 1 of 3</p>
+  <div data-step="1"><div class="fld" data-f="type"><span class="lbl" id="l-type">What do you sell?</span><div class="opts" role="radiogroup" aria-labelledby="l-type">
+    <label class="opt"><input type="radio" name="type" value="apparel"><span><b>Apparel and footwear</b><small>Shoes, tees, bags</small></span></label><label class="opt"><input type="radio" name="type" value="beauty"><span><b>Beauty and skincare</b><small>Bottles, jars, tubes</small></span></label><label class="opt"><input type="radio" name="type" value="home"><span><b>Home and decor</b><small>Lamps, vases, textiles</small></span></label><label class="opt"><input type="radio" name="type" value="jewelry"><span><b>Jewelry and accessories</b><small>Rings, chains, small objects</small></span></label><label class="opt"><input type="radio" name="type" value="other"><span><b>Something else</b><small>Other physical products</small></span></label></div><span class="err" role="alert">Choose what you sell.</span></div></div>
+  <div data-step="2" hidden><div class="grid2"><div class="fld" data-f="vol"><label for="vol">Images per month</label><select class="in" id="vol" name="vol"><option value="">Choose</option><option>Up to 50</option><option>50 to 200</option><option>200 to 1,000</option><option>More than 1,000</option></select><span class="err" role="alert">Choose a volume.</span></div>
+  <div class="fld" data-f="plat"><label for="plat">Where do you sell?</label><select class="in" id="plat" name="plat"><option value="">Choose</option><option>My own online store</option><option>A marketplace</option><option>Both</option><option>Not yet</option></select><span class="err" role="alert">Choose where you sell.</span></div></div></div>
+  <div data-step="3" hidden><div class="fld" data-f="email"><label for="email">Work email</label><input class="in" id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@yourshop.example"><span class="err" role="alert">Enter an email like name@shop.com.</span></div>
+  <div class="fld" data-f="agree" style="margin-top:16px"><label class="chk"><input type="checkbox" name="agree"><span>I understand this is a demo and nothing is sent or stored. I have read the <a href="privacy.html">privacy policy</a>.</span></label><span class="err" role="alert">Tick the box to continue.</span></div></div>
+  <div class="demo__act" style="margin-top:4px"><button class="btn btn--ghost btn--sm" type="button" data-back hidden>Back</button><button class="btn" type="submit" data-next>Continue<span class="btn__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></button></div>
+</form>
+<div class="form done" data-done tabindex="-1" role="status"><h2>You are on the demo list.</h2><p>Nothing was sent. In a real product you would get an email at <b data-eo></b> with your 20 credits.</p><div class="sum" data-sum></div><div class="demo__act"><button class="btn btn--ghost btn--sm" type="button" data-edit>Change my answers</button><a class="btn btn--sm" href="try.html">Back to the demo<span class="btn__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a></div></div>
+<div><h2 style="font-size:2rem;max-width:14ch">What the waitlist gets.</h2><ul class="list" style="margin-top:22px"><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>20 free credits</b> for the first 500 sign-ups.</span></li><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>All five scenes</b> and three tones from day one.</span></li><li><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>You pick what we build first</b>: batch mode, API or marketplace presets.</span></li></ul><p class="note" style="margin-top:22px">Plinth is a fictional product. This form is part of a design demo.</p></div>
+</div></section></main>
+
+<footer class="ftr"><div class="wrap">
+  <div class="ftr__g">
+    <div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10.5" r="6.5" fill="currentColor" opacity=".6"/><rect x="3.5" y="19" width="25" height="9.5" rx="4" fill="currentColor"/></svg><span>Plinth</span></a><p class="ftr__b">Studio-style product photos from phone snapshots. A design and front-end demo; the product is fictional.</p></div>
+    <div><p class="fh">Product</p><ul><li><a href="try.html">Try it</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="api.html">API and integrations</a></li></ul></div>
+    <div><p class="fh">Use cases</p><ul><li><a href="for-apparel.html">Apparel and footwear</a></li><li><a href="for-beauty.html">Beauty and skincare</a></li><li><a href="for-home.html">Home and decor</a></li><li><a href="for-jewelry.html">Jewelry and accessories</a></li></ul></div>
+    <div><p class="fh">Company</p><ul><li><a href="about.html">About and contact</a></li><li><a href="security.html">Security and data</a></li><li><a href="faq.html">FAQ</a></li><li><a href="signup.html">Join the waitlist</a></li></ul></div>
+  </div>
+  <div class="ftr__d"><span>Demo project. The company is fictional.</span><span><a href="privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a></span></div>
+</div></footer>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true"><div class="sheet__bg" data-close></div><div class="sheet__p lgs">
+  <div class="sheet__top"><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="10.5" r="6.5" fill="currentColor" opacity=".6"/><rect x="3.5" y="19" width="25" height="9.5" rx="4" fill="currentColor"/></svg><span>Plinth</span></a><button class="x" type="button" aria-label="Close menu" data-close><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <a class="sheet__l" href="index.html">Home</a><a class="sheet__l" href="try.html">Try it</a><a class="sheet__l" href="use-cases.html">Use cases</a><a class="sheet__l" href="gallery.html">Gallery</a><a class="sheet__l" href="pricing.html">Pricing</a><a class="sheet__l" href="api.html">API</a><a class="sheet__l" href="about.html">About</a><a class="sheet__l" href="security.html">Security</a><a class="sheet__l" href="faq.html">FAQ</a>
+  <a class="btn " href="signup.html">Join the waitlist<span class="btn__ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+</div></div>
+<script src="assets/vendor/gsap.min.js?v=mxm6uxff" defer></script>
+<script src="assets/site.js?v=mxm6uxff" defer></script>
+</body>
+</html>

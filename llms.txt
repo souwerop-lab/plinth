@@ -1,0 +1,43 @@
+# Plinth
+
+> Demo project: Plinth, a fictional AI photo tool. Upload a phone snapshot, choose a scene and get a clean studio-style product image. Preset examples.
+
+## About
+
+Fictional AI product-photo tool built as a portfolio demo. Not a real service.
+
+## Services and prices
+
+- Starter plan: 10 credits a month, studio and marble scenes, exports up to 1024 px. — 0 USD
+- Seller plan: 150 credits a month, five scenes, three tones, exports up to 2048 px. — 19 USD
+- Studio plan: 600 credits a month, batch runs, API access and webhooks, 3 team members. — 59 USD
+- Scale plan: 2,500 credits a month, custom scene presets, 10 team members. — 149 USD
+
+## Contact
+
+- Email: hello@plinth.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/plinth/): Plinth: studio photos for your products from any phone snapshot
+- [About and contact | Plinth](https://souwerop-lab.github.io/plinth/about.html)
+- [API and integrations | Plinth](https://souwerop-lab.github.io/plinth/api.html)
+- [FAQ | Plinth](https://souwerop-lab.github.io/plinth/faq.html)
+- [Apparel and footwear | Plinth](https://souwerop-lab.github.io/plinth/for-apparel.html)
+- [Beauty and skincare | Plinth](https://souwerop-lab.github.io/plinth/for-beauty.html)
+- [Home and decor | Plinth](https://souwerop-lab.github.io/plinth/for-home.html)
+- [Jewelry and accessories | Plinth](https://souwerop-lab.github.io/plinth/for-jewelry.html)
+- [Gallery of examples | Plinth](https://souwerop-lab.github.io/plinth/gallery.html)
+- [Pricing | Plinth](https://souwerop-lab.github.io/plinth/pricing.html)
+- [Privacy policy | Plinth](https://souwerop-lab.github.io/plinth/privacy.html)
+- [Security and data | Plinth](https://souwerop-lab.github.io/plinth/security.html)
+- [Join the waitlist | Plinth](https://souwerop-lab.github.io/plinth/signup.html)
+- [Terms of service | Plinth](https://souwerop-lab.github.io/plinth/terms.html)
+- [Try the demo | Plinth](https://souwerop-lab.github.io/plinth/try.html)
+- [Use cases | Plinth](https://souwerop-lab.github.io/plinth/use-cases.html)
+
+## FAQ
+
+- What does Plinth do? Plinth takes a phone photo of a product and returns a studio-style image with a clean backdrop and even light. This site is a demo with prepared examples.
+- How do credits work? One credit makes one finished image at up to 2048 px. A re-run of the same scene costs half a credit.
+- Do you train on my photos? No. Uploads are used to make your images and are not used to train models.
